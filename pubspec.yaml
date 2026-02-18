@@ -1,0 +1,51 @@
+name: wattnbeaber_app
+description: "Sistema IoT para monitoreo de consumo energético e hídrico"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # HTTP Client
+  http: ^1.2.0
+  
+  # State Management
+  provider: ^6.1.0
+  
+  # Storage local (para guardar token)
+  shared_preferences: ^2.2.0
+  
+  # Gráficas
+  fl_chart: ^0.66.0
+  
+  # JWT Decoder
+  jwt_decoder: ^2.0.1
+  
+  # Formateo de fechas
+  intl: ^0.19.0
+  
+  # Permisos
+  permission_handler: ^11.3.0
+  
+  # Abrir configuración WiFi
+  app_settings: ^5.1.1
+  
+  # Iconos personalizados
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  
+  # Si tienes assets (imágenes, iconos), descomenta:
+  # assets:
+  #   - assets/images/
+  #   - assets/icons/
